@@ -1,0 +1,44 @@
+{
+  "model": "Extra Trees",
+  "params": {
+    "model__n_estimators": 300,
+    "model__min_samples_leaf": 1,
+    "model__max_features": "sqrt",
+    "model__max_depth": null
+  },
+  "preprocessing": "+ outlier clipping",
+  "cv_rmse": 0.683360884002791,
+  "test": {
+    "mae": 0.5232487468671679,
+    "rmse": 0.6804139530109323,
+    "r2": 0.40230229425407604,
+    "exact_after_rounding": 0.5733082706766918,
+    "within_1_point": 0.9699248120300752
+  },
+  "baseline_test": {
+    "mae": 0.694789576149019,
+    "rmse": 0.8801023384558065,
+    "r2": -3.492432397722567e-06,
+    "exact_after_rounding": 0.43703007518796994,
+    "within_1_point": 0.9266917293233082
+  },
+  "by_wine_type": {
+    "red": {
+      "n": 267,
+      "mae": 0.4552559300873908,
+      "rmse": 0.5840994790400844,
+      "r2": 0.43741152232913894,
+      "exact_after_rounding": 0.6554307116104869,
+      "within_1_point": 0.9887640449438202
+    },
+    "white": {
+      "n": 797,
+      "mae": 0.5460267670430782,
+      "rmse": 0.7097632552006427,
+      "r2": 0.38118275204492014,
+      "exact_after_rounding": 0.5457967377666249,
+      "within_1_point": 0.9636135508155583
+    }
+  },
+  "sklearn_version": "1.9.1"
+}
